@@ -1,20 +1,16 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        int copy = x;
-        int temp = 0;
-        int reverse = 0;
-        if (copy < 0){
-            return false;
-        }
-        while (x > 0){
-            temp = x % 10;
-            x /= 10;
-            if (reverse > INT_MAX / 10 || reverse == INT_MAX && temp > 7){
+        string number = to_string(x);
+        int i = 0;
+        int j = number.length() - 1;
+        while (i <= j){
+            if (number[i] != number[j]){
                 return false;
-            }                
-            reverse = reverse*10 + temp;
+            }
+            i++;
+            j--;
         }
-        return reverse == copy;
+        return true;
     }
 };
