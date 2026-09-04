@@ -1,15 +1,20 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        int b = x;
-        long long a = 0;
-        if (x < 0 ){
+        int copy = x;
+        int temp = 0;
+        int reverse = 0;
+        if (copy < 0){
             return false;
         }
-        for (; x > 0; x = x / 10){
-            int lastdigit = x % 10;
-            a = a * 10 + lastdigit;
+        while (x > 0){
+            temp = x % 10;
+            x /= 10;
+            if (reverse > INT_MAX / 10 || reverse == INT_MAX && temp > 7){
+                return false;
+            }                
+            reverse = reverse*10 + temp;
         }
-        return a == b;
+        return reverse == copy;
     }
 };
