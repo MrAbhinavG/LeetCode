@@ -1,14 +1,16 @@
 class Solution {
 public:
     int reverse(int x) {
-        int a = 0;
-        for (; x != 0; x = x / 10){
-            int n = x % 10;
-            if (a > INT_MAX / 10 || (a == INT_MAX / 10 && n > 7) || a < INT_MIN / 10 || (a == INT_MIN / 10 && n < -8)){
+        int temp = 0;
+        int reverse = 0;
+        while (x != 0){
+            temp = x % 10;
+            x /= 10;
+            if (reverse > INT_MAX / 10 || reverse == INT_MAX && temp == 7 || reverse < INT_MIN / 10 || reverse == INT_MIN && temp == -8){
                 return 0;
-            }
-            a = a * 10 + n;
+            }                
+            reverse = reverse*10 + temp;
         }
-        return a;
+        return reverse;
     }
 };
