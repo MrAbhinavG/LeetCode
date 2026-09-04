@@ -1,16 +1,14 @@
 class Solution {
 public:
     bool isPalindrome(int x) {
-        string number = to_string(x);
-        int i = 0;
-        int j = number.length() - 1;
-        while (i <= j){
-            if (number[i] != number[j]){
-                return false;
-            }
-            i++;
-            j--;
+        if (x < 0 || x % 10 == 0 && x != 0){
+            return false;
         }
-        return true;
+        int reversehalf = 0;
+        while (x > reversehalf){
+            reversehalf = reversehalf * 10 + x % 10;
+            x /= 10;
+        }
+        return x == reversehalf || x == reversehalf / 10;
     }
 };
