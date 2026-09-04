@@ -5,7 +5,8 @@ public:
         int fibonacci_last = 1;
         for (int i = 0; i < n; i++){
             int fibonacci_n = fibonacci_last + fibonacci_second_last;
-            fibonacci_second_last = fibonacci_last;                fibonacci_last = fibonacci_n;
+            fibonacci_second_last = fibonacci_last;
+            fibonacci_last = fibonacci_n;
         }
         return fibonacci_second_last;
     }
