@@ -6,7 +6,7 @@ public:
         while (x != 0){
             temp = x % 10;
             x /= 10;
-            if (reverse > INT_MAX / 10 || reverse == INT_MAX /10 && temp > 7 || reverse < INT_MIN / 10 || reverse == INT_MIN / 10 && temp < -8){
+            if (reverse > INT_MAX / 10 || reverse == INT_MAX / 10 && temp > 7 || reverse < INT_MIN / 10 || reverse == INT_MIN / 10 && temp < -8){
                 return 0;
             }                
             reverse = reverse*10 + temp;
