@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/MrAbhinavG/LeetCode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/MrAbhinavG/LeetCode/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/MrAbhinavG/LeetCode/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/MrAbhinavG/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/MrAbhinavG/LeetCode/tree/master/0031-next-permutation) |
+| [0048-rotate-image](https://github.com/MrAbhinavG/LeetCode/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/MrAbhinavG/LeetCode/tree/master/0053-maximum-subarray) |
 | [0073-set-matrix-zeroes](https://github.com/MrAbhinavG/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/MrAbhinavG/LeetCode/tree/master/0075-sort-colors) |
@@ -105,5 +107,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/MrAbhinavG/LeetCode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/MrAbhinavG/LeetCode/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
