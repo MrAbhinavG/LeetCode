@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/MrAbhinavG/LeetCode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/MrAbhinavG/LeetCode/tree/master/0189-rotate-array) |
+| [0258-add-digits](https://github.com/MrAbhinavG/LeetCode/tree/master/0258-add-digits) |
 | [0509-fibonacci-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 ## Array
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/MrAbhinavG/LeetCode/tree/master/0054-spiral-matrix) |
+| [0258-add-digits](https://github.com/MrAbhinavG/LeetCode/tree/master/0258-add-digits) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MrAbhinavG/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Union-Find
 |  |
@@ -164,4 +166,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/MrAbhinavG/LeetCode/tree/master/0493-reverse-pairs) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/MrAbhinavG/LeetCode/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
