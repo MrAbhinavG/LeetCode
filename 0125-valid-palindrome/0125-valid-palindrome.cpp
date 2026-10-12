@@ -10,11 +10,9 @@ public:
             while (i < j && !isalnum(s[j])){
                 j--;
             }
-            if (i < j && tolower(s[i]) != tolower(s[j])){
+            if (i < j && tolower(s[i++]) != tolower(s[j--])){
                 return false;
             }
-            i++;
-            j--;
         }
         return true;
     }
