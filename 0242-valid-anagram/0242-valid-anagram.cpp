@@ -4,7 +4,7 @@ public:
         if (s.length() ^ t.length()){
             return false;
         }
-        vector<int> hashmap(26, 0);
+        int hashmap[26] = {0};
         for(int i = 0; i < s.length(); i++){
             hashmap[s[i] - 'a']++;
             hashmap[t[i] - 'a']--;
