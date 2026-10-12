@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0509-fibonacci-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1903-largest-odd-number-in-string](https://github.com/MrAbhinavG/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Array
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/MrAbhinavG/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/MrAbhinavG/LeetCode/tree/master/0344-reverse-string) |
+| [1903-largest-odd-number-in-string](https://github.com/MrAbhinavG/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 ## Matrix
 |  |
 | ------- |
@@ -178,4 +180,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/MrAbhinavG/LeetCode/tree/master/0258-add-digits) |
+## Greedy
+|  |
+| ------- |
+| [1903-largest-odd-number-in-string](https://github.com/MrAbhinavG/LeetCode/tree/master/1903-largest-odd-number-in-string) |
 <!---LeetCode Topics End-->
