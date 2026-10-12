@@ -4,9 +4,7 @@ public:
         int n = s.size() - 1;
         int i = 0;
         while(i < n){
-            swap(s[i], s[n]);
-            i++;
-            n--;
+            swap(s[i++],s[n--]);
         }
     }
 };
