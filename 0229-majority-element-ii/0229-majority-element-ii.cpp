@@ -7,11 +7,11 @@ public:
         int element1 = 0;
         int element2 = 0;
         for (int i = 0; i < nums.size(); i++){
-            if (counter1 == 0 && nums[i] ^ element2){
+            if (counter1 == 0 && nums[i] != element2){
                 counter1 = 1;
                 element1 = nums[i];
             }
-            else if (counter2 == 0 && nums[i] ^ element1){
+            else if (counter2 == 0 && nums[i] != element1){
                 counter2 = 1;
                 element2 = nums[i];
             }
