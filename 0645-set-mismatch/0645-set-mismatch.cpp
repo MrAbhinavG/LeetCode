@@ -1,22 +1,38 @@
 class Solution {
 public:
     vector<int> findErrorNums(vector<int>& nums) {
+        int xornum = 0;
+        int diffbit = 0;
         int n = nums.size();
-        int missing;
-        int duplicate;
-        long long linear_sum = (long long)n * (n + 1) / 2;
-        long long square_sum = (long long)n * (n + 1) * (2 * n + 1) / 6;
-        long long array_linear_sum = 0;
-        long long array_square_sum = 0;
-        for (int i = 0; i < n; i++){
-            array_linear_sum += nums[i];
-            array_square_sum += (long long)nums[i] * nums[i];
+        for (int i = 0; i < n; i++) {
+            xornum ^= nums[i];
+            xornum ^= (i + 1);
         }
-        long long x = linear_sum - array_linear_sum;
-        long long y = square_sum - array_square_sum;
-        y = y / x;
-        missing = (x + y) / 2;
-        duplicate = y - missing;
-        return {duplicate, missing};
+        diffbit = xornum & ~(xornum - 1);
+        int oneclub = 0;
+        int zeroclub = 0;
+        for (int i = 0; i < n; i++) {
+            if (nums[i] & diffbit) {
+                oneclub ^= nums[i];
+            } else {
+                zeroclub ^= nums[i];
+            }
+            if ((i + 1) & diffbit) {
+                oneclub ^= (i + 1);
+            } else {
+                zeroclub ^= (i + 1);
+            }
+        }
+        int count = 0;
+        for (int i = 0; i < n; i++) {
+            if (nums[i] == zeroclub) {
+                count++;
+            }
+        }
+        if (count == 2) {
+            return {zeroclub, oneclub};
+        } else {
+            return {oneclub, zeroclub};
+        }
     }
 };
