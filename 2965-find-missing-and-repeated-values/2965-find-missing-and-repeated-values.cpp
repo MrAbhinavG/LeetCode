@@ -25,11 +25,10 @@ public:
                 }
                 if (temp & diffbit) {
                     oneclub ^= (temp);
-                    temp++;
                 } else {
                     zeroclub ^= (temp);
-                    temp++;
                 }
+                temp++;
             }
         }
         temp = 0;
