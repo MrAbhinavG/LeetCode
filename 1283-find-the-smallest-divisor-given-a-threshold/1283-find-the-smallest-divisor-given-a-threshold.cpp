@@ -14,16 +14,14 @@ public:
     int smallestDivisor(vector<int>& nums, int threshold) {
         int low = 1;
         int high = *max_element(nums.begin(), nums.end());
-        int ans = 0;
         while (low <= high) {
             int mid = low + (high - low) / 2;
             if (sum(nums, mid, threshold) <= threshold) {
-                ans = mid;
                 high = mid - 1;
             } else {
                 low = mid + 1;
             }
         }
-        return ans;
+        return low;
     }
 };
