@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int possible(vector<int> & nums, int limit) {
+    int possible(vector<int>& nums, int limit) {
         int count = 1;
         int sum = 0;
         int n = nums.size();
