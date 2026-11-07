@@ -10,13 +10,13 @@ public:
             int mid = (low + high) >> 1;
             int value = matrix[mid / n][mid % n];
             if (value == target) {
-                return 1;
+                return true;
             } else if (value > target) {
                 high = mid - 1;
             } else {
                 low = mid + 1;
             }
         }
-        return 0;
+        return false;
     }
 };
