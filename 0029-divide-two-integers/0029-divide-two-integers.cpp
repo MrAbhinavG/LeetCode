@@ -7,7 +7,7 @@ public:
         if (divisor == dividend) {
             return 1;
         }
-        if (divisor == INT_MIN && dividend == -1) {
+        if (dividend == INT_MIN && divisor == -1) {
             return INT_MAX;
         }
         long q = 0;
@@ -18,12 +18,6 @@ public:
             }
             q += 1 << count;
             dividend1 -= (divisor1 << count);
-        }
-        if (q == (1 << 31) && !sign) {
-            return INT_MIN;
-        }
-        if (q == (1 << 31) && sign) {
-            return INT_MAX;
         }
         return (sign) ? q : -q;
     }
