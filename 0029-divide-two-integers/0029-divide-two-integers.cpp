@@ -19,6 +19,9 @@ public:
             q += 1 << count;
             dividend1 -= (divisor1 << count);
         }
+        if (q > INT_MAX) {
+            return sign ? INT_MAX : INT_MIN;
+        }
         return (sign) ? q : -q;
     }
 };
