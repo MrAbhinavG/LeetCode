@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int converter (char a) {
+    int converter(char a) {
         if (a == 'I') {
             return 1;
         } else if (a == 'V') {
@@ -20,7 +20,7 @@ public:
     int romanToInt(string s) {
         int n = s.size();
         int number = 0;
-        for (int i = 0; i < n - 1; i++){
+        for (int i = 0; i < n - 1; i++) {
             int current = converter(s[i]);
             if (current < converter(s[i + 1])) {
                 number -= current;
