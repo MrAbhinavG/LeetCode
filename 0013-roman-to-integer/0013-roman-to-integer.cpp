@@ -21,10 +21,11 @@ public:
         int n = s.size();
         int number = 0;
         for (int i = 0; i < n - 1; i++){
-            if (converter(s[i]) < converter(s[i + 1])) {
-                number -= converter(s[i]);
+            int current = converter(s[i]);
+            if (current < converter(s[i + 1])) {
+                number -= current;
             } else {
-                number += converter(s[i]);
+                number += current;
             }
         }
         number += converter(s[n - 1]);
