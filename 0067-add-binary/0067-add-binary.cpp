@@ -12,21 +12,21 @@ public:
         int carry = 0;
         while (pointerb >= 0) {
             if ((a[pointera] == '1') & (b[pointerb] == '1')) {
-                if (carry & 1) {
+                if (carry) {
                     result.push_back('1');
                 } else {
                     result.push_back('0');
                 }
                 carry = 1;
             } else if (a[pointera] == '0' && b[pointerb] == '0') {
-                if (carry & 1) {
+                if (carry) {
                     result.push_back('1');
                     carry = 0;
                 } else {
                     result.push_back('0');
                 }
             } else {
-                if (carry & 1) {
+                if (carry) {
                     result.push_back('0');
                 } else {
                     result.push_back('1');
