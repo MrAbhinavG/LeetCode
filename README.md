@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/0013-roman-to-integer) |
 | [0029-divide-two-integers](https://github.com/MrAbhinavG/LeetCode/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/MrAbhinavG/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/MrAbhinavG/LeetCode/tree/master/0050-powx-n) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/MrAbhinavG/LeetCode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/0013-roman-to-integer) |
 | [0073-set-matrix-zeroes](https://github.com/MrAbhinavG/LeetCode/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/MrAbhinavG/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/MrAbhinavG/LeetCode/tree/master/0169-majority-element) |
@@ -189,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/MrAbhinavG/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/MrAbhinavG/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MrAbhinavG/LeetCode/tree/master/0344-reverse-string) |
