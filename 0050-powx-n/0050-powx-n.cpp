@@ -1,24 +1,26 @@
 class Solution {
 public:
-    double power(double x, long n) {
-        if (n == 1) {
-            return x;
-        } else if (n & 1) {
-            return x * power(x, n - 1);
-        } else {
-            double ans = power(x, n / 2);
-            return ans * ans;
-        }
-    }
     double myPow(double x, int n) {
-        if (n == 0 || x == 1) {
+        if (x == 1 || n == 0) {
             return 1.0;
         }
-        long nn = n;
-        if (nn < 0) {
-            nn = -nn;
+        long power = n;
+        if (power < 0) {
+            power = -power;
         }
-        double ans = power(x, nn);
-        return (n > 0) ? ans : 1.0 / ans;
+        double ans = 1;
+        while (power > 0) {
+            if (power & 1) {
+                ans = ans * x;
+                power--;
+            } else {
+                x = x * x;
+                power = power / 2;
+            }
+        }
+        if (n < 0) {
+            ans = 1.0 / ans;
+        }
+        return ans;
     }
 };
