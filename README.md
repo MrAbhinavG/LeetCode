@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/MrAbhinavG/LeetCode/tree/master/0048-rotate-image) |
 | [0050-powx-n](https://github.com/MrAbhinavG/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/MrAbhinavG/LeetCode/tree/master/0066-plus-one) |
+| [0067-add-binary](https://github.com/MrAbhinavG/LeetCode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/MrAbhinavG/LeetCode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/MrAbhinavG/LeetCode/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/MrAbhinavG/LeetCode/tree/master/0231-power-of-two) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0029-divide-two-integers](https://github.com/MrAbhinavG/LeetCode/tree/master/0029-divide-two-integers) |
+| [0067-add-binary](https://github.com/MrAbhinavG/LeetCode/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/MrAbhinavG/LeetCode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/MrAbhinavG/LeetCode/tree/master/0191-number-of-1-bits) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/MrAbhinavG/LeetCode/tree/master/0054-spiral-matrix) |
+| [0067-add-binary](https://github.com/MrAbhinavG/LeetCode/tree/master/0067-add-binary) |
 | [0258-add-digits](https://github.com/MrAbhinavG/LeetCode/tree/master/0258-add-digits) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/MrAbhinavG/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Union-Find
@@ -199,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/MrAbhinavG/LeetCode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/MrAbhinavG/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MrAbhinavG/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0067-add-binary](https://github.com/MrAbhinavG/LeetCode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/MrAbhinavG/LeetCode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/MrAbhinavG/LeetCode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/MrAbhinavG/LeetCode/tree/master/0344-reverse-string) |
