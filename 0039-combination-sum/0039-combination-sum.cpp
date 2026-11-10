@@ -1,7 +1,7 @@
 class Solution {
 public:
     void function(vector<int>& candidates, int target, int n,
-                  vector<vector<int>>& ans, vector<int> temp, int index) {
+                  vector<vector<int>>& ans, vector<int>& temp, int index) {
         if (index == n) {
             if (target == 0) {
                 ans.push_back(temp);
