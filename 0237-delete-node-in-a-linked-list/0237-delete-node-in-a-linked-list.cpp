@@ -9,8 +9,9 @@
 class Solution {
 public:
     void deleteNode(ListNode* node) {
-        ListNode* mover = node;
-        mover->val = mover->next->val;
-        mover->next = mover->next->next;
+        ListNode* deleted = node->next;
+        node->val = node->next->val;
+        node->next = node->next->next;
+        delete(deleted);
     }
 };
