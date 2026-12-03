@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/MrAbhinavG/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/MrAbhinavG/LeetCode/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/MrAbhinavG/LeetCode/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/MrAbhinavG/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/MrAbhinavG/LeetCode/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0876-middle-of-the-linked-list) |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/MrAbhinavG/LeetCode/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/MrAbhinavG/LeetCode/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/MrAbhinavG/LeetCode/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/MrAbhinavG/LeetCode/tree/master/1922-count-good-numbers) |
 ## Memoization
@@ -328,8 +330,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/MrAbhinavG/LeetCode/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0206-reverse-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
