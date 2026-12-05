@@ -102,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/MrAbhinavG/LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/MrAbhinavG/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MrAbhinavG/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/MrAbhinavG/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/MrAbhinavG/LeetCode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0234-palindrome-linked-list) |
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/MrAbhinavG/LeetCode/tree/master/0018-4sum) |
 | [0075-sort-colors](https://github.com/MrAbhinavG/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/MrAbhinavG/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0148-sort-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/MrAbhinavG/LeetCode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/MrAbhinavG/LeetCode/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/MrAbhinavG/LeetCode/tree/master/0242-valid-anagram) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/MrAbhinavG/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/MrAbhinavG/LeetCode/tree/master/0053-maximum-subarray) |
+| [0148-sort-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/MrAbhinavG/LeetCode/tree/master/0169-majority-element) |
 | [0191-number-of-1-bits](https://github.com/MrAbhinavG/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/MrAbhinavG/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -279,6 +282,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Merge Sort
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0148-sort-list) |
 | [0493-reverse-pairs](https://github.com/MrAbhinavG/LeetCode/tree/master/0493-reverse-pairs) |
 ## Ordered Set
 |  |
@@ -343,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/MrAbhinavG/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/MrAbhinavG/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0148-sort-list) |
 | [0160-intersection-of-two-linked-lists](https://github.com/MrAbhinavG/LeetCode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0234-palindrome-linked-list) |
