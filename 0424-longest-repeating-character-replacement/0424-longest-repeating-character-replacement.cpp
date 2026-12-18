@@ -12,7 +12,6 @@ public:
             maxf = max(maxf, hash[s[i] - 'A']);
             if (i - left + 1 - maxf > k)
             {
-                maxf = 0;
                 hash[s[left] - 'A']--;
                 left++;
             }
