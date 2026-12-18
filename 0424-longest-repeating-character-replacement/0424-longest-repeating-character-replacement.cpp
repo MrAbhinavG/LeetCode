@@ -16,7 +16,8 @@ public:
                 hash[s[left] - 'A']--;
                 left++;
             }
-            if (i - left + 1 - maxf <= k)
+            // if (i - left + 1 - maxf <= k)
+            else
             {
                 maxlen = max(maxlen, i - left + 1);
             }
