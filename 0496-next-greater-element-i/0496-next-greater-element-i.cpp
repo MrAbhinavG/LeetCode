@@ -7,22 +7,17 @@ public:
         stack<int> nextgreater;
         unordered_map<int, int> hash;
         for (int i = m - 1; i >= 0; i--) {
+            while (!nextgreater.empty() && nextgreater.top() <= nums2[i]) {
+                nextgreater.pop();
+            }
             if (nextgreater.empty()) {
                 hash[nums2[i]] = -1;
             } else {
-                while (!nextgreater.empty() && nextgreater.top() <= nums2[i]) {
-                    nextgreater.pop();
-                }
-                if (nextgreater.empty()) {
-                    hash[nums2[i]] = -1;
-                } else {
-                    hash[nums2[i]] = nextgreater.top();
-                }
+                hash[nums2[i]] = nextgreater.top();
             }
             nextgreater.push(nums2[i]);
         }
-        for (int i = 0; i < n; i++)
-        {
+        for (int i = 0; i < n; i++) {
             ans[i] = hash[nums1[i]];
         }
         return ans;
