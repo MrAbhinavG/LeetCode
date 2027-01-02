@@ -420,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0155-min-stack](https://github.com/MrAbhinavG/LeetCode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/MrAbhinavG/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/MrAbhinavG/LeetCode/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/MrAbhinavG/LeetCode/tree/master/0496-next-greater-element-i) |
@@ -458,4 +459,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/MrAbhinavG/LeetCode/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/MrAbhinavG/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [2104-sum-of-subarray-ranges](https://github.com/MrAbhinavG/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/MrAbhinavG/LeetCode/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
